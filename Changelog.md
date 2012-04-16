@@ -1,5 +1,22 @@
 For features that are coming, see the [roadmap](https://github.com/stayradiated/Nitro/wiki/Roadmap).
 
+### 1.1 (2012-04-16)
+- Adds French Translation
+- Adds Italian Translation
+- Adds Russian Translation
+- Adds Vietnamese Translation
+- Adds Arabic Translation
+- Adds Ambiance Theme
+- Adds Adwaita Theme
+- Adds Coffee Theme
+- Adds Elementary Theme
+- Adds Radiance Theme
+- Adds Wunderlist Theme
+- Adds Justin Bieber Theme
+- Fixes bug where items would not immediately update
+
+---
+
 ### 1.0.8 (2012-04-11)
 - Adds German Translation
 - Adds Spanish Translation
