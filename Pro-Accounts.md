@@ -14,4 +14,4 @@ We'll also introduce Pro Accounts which have some extra features.
 - Print your tasks
 - Pro Badge
 
-Pro Accounts will be fairly cheap. Probably **around $5 a year**.
+Pro Accounts will be fairly cheap. Probably **a one off fee of $10**.
