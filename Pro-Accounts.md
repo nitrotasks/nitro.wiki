@@ -1,6 +1,8 @@
 Nitro sync will cost money to run. Nitro sync will be **free** but the web version will have ads.
 
 We'll also introduce Pro Accounts which have some extra features.
+
+### Pro Features
 - No Ads
 - Silly languages
 - More Themes than free
