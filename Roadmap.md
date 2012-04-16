@@ -1,9 +1,5 @@
 This is what is planned for Nitro in the future. Check out the [changelog](https://github.com/stayradiated/Nitro/wiki/Changelog) for previous updates.
 
-### Nitro 1.1
-- Themes
-- French, Italian, Russian, Vietnamese & Arabic Translations
-
 ### Nitro 1.2
 - Keyboard Shortcuts
 - Ubuntu & Gnome Appmenu Support
