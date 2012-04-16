@@ -11,7 +11,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Custom Backgrounds
 
 ### Nitro 1.3
-- Sync
+- Sync (probably Ubuntu One)
 - Firefox Version
 - Windows Version
 - Mac Version
@@ -19,7 +19,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Ubuntu Software Center Version
 
 ### Nitro 1.4
-- Pro Accounts
+- [Pro Accounts](https://github.com/stayradiated/Nitro/wiki/Pro-Accounts)
 - Import from Things/Google Tasks/Astrid/Wunderlist etc
 - Filters/Sort by date
 - Print Tasks
