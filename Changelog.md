@@ -1,4 +1,4 @@
-For features that are coming, see the roadmap.
+For features that are coming, see the [roadmap](https://github.com/stayradiated/Nitro/wiki/Roadmap).
 
 ### 1.0.8 (2012-04-11)
 - Adds German Translation
