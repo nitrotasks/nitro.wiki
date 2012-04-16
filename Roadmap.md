@@ -7,7 +7,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 ### Nitro 1.2
 - Keyboard Shortcuts
 - Ubuntu & Gnome Appmenu Support
-- Unity Intergration
+- Unity Integration
 - Custom Backgrounds
 
 ### Nitro 1.3
