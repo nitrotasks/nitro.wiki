@@ -27,5 +27,5 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 ### Nitro 2.0
 - Android App
 - iOS App
-- Windows Phone App
+- Windows Phone App (If Microsoft gives us an incentive)
 - Windows 8 App
