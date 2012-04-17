@@ -2,6 +2,8 @@ Nitro sync will cost money to run. Nitro sync will be **free** but the web versi
 
 We'll also introduce Pro Accounts which have some extra features.
 
+**Pro Accounts will support the development of Nitro**
+
 ### Pro Features
 - No Ads
 - Silly languages
