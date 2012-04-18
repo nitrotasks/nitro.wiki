@@ -3,12 +3,13 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 ### Nitro 1.2
 - Keyboard Shortcuts
 - Ubuntu Appmenu Support
-- Gnome Shell Support
-- Unity Quicklists
+- Gnome Shell Support (Maybe)
+- Unity Quicklists (Maybe)
 - Custom Backgrounds
+- Sync Architecture in Place
 
 ### Nitro 1.3
-- Sync (probably Ubuntu One)
+- Sync (probably Ubuntu One, Dropbox & FTP)
 - Firefox Version
 - Windows Version
 - Mac Version
