@@ -8,6 +8,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 
 ### Nitro 1.3
 - Fixing stuff
+- Big refactor where we fix all the shit
 - Time for us to work on sync
 
 ### Nitro 1.4
