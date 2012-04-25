@@ -5,13 +5,9 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Ubuntu Appmenu Support
 - Custom Backgrounds
 - Sync Architecture in Place
+- Refactor of shit
 
 ### Nitro 1.3
-- Fixing stuff
-- Big refactor where we fix all the shit
-- Time for us to work on sync
-
-### Nitro 1.4
 - Sync (probably Ubuntu One, Dropbox & FTP)
 - Firefox Version
 - Windows Version
@@ -19,7 +15,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Online Version
 - Ubuntu Software Center Version
 
-### Nitro 1.5
+### Nitro 1.4
 - [Pro Accounts](https://github.com/stayradiated/Nitro/wiki/Pro-Accounts)
 - Import from Things/Google Tasks/Astrid/Wunderlist etc
 - Filters/Sort by date
