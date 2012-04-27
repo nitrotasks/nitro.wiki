@@ -1,5 +1,20 @@
 For features that are coming, see the [roadmap](https://github.com/stayradiated/Nitro/wiki/Roadmap).
 
+### 1.2 (2012-04-27)
+- Adds Keyboard Shortcuts
+- Chrome Version has custom backgrounds
+- Ubuntu Version has App Menu Support
+- About Dialog
+- New Settings
+- Donate/Report Bug/Help buttons
+- Bug fixes that I can't remember
+- Adds Basque Translation
+- Adds Finnish Translation
+- Adds Polish Translation
+- Mega Refactor
+
+---
+
 ### 1.1 (2012-04-16)
 - Adds French Translation
 - Adds Italian Translation
