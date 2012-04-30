@@ -9,7 +9,6 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Removal of Someday
 - Smart Filters
 - New Icon & Branding
-
 - Firefox Version
 - Windows Version
 - Mac Version
