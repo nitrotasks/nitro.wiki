@@ -4,7 +4,8 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Context search
 - Nitro Sync (probably Dropbox, Ubuntu One, Google Drive)
 - All Tasks
-- Schedule Tasks 
+- Schedule Tasks
+- Recurring Tasks
 - New Icon & Branding
 - Firefox Version
 - Windows Version
@@ -17,6 +18,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Print Tasks/Export
 - Use XDG-Basedir spec
 - Ubuntu Software Center
+- Filters
 - Font Size Adjustment
 - Right to left UI (Arabic etc)
 - Calendar starting on Monday
