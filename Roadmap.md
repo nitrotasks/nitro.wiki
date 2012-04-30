@@ -6,6 +6,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - All Tasks
 - Schedule Tasks
 - Recurring Tasks
+- Removal of Someday
 - New Icon & Branding
 - Firefox Version
 - Windows Version
