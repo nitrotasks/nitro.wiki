@@ -1,5 +1,14 @@
 For features that are coming, see the [roadmap](https://github.com/stayradiated/Nitro/wiki/Roadmap).
 
+### 1.2.4 (2012-04-01)
+- Fixes Languages on Linux
+- Fixes localhost error on chrome
+
+### 1.2.3 (2012-04-30)
+- Added Hungarian
+- Fixes bug where remove from today would look ugly
+- New Sync settings
+
 ### 1.2.2 (2012-04-29)
 - Updated Italian
 - Added Spanish
