@@ -10,5 +10,6 @@ We'll also introduce Pro Accounts which have some extra features.
 - Shared Lists + Cloud Sharing (e.g. you get a url so that anyone can access that list)
 - A warm fuzzy feeling
 - Pro Badge
+- Email Tasks to Nitro
 
 Pro Accounts will be fairly cheap. Probably **a one off fee of $10**.
