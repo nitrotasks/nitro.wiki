@@ -1,5 +1,20 @@
 For features that are coming, see the [roadmap](https://github.com/stayradiated/Nitro/wiki/Roadmap).
 
+### 1.2.5 (2012-04-02)
+- Added 'All Tasks' list
+- Search now only searches the current list (use the All Tasks list to search all tasks)
+- Fixes dropdown menu position in Wunderlist theme
+- Added a keyboard shortcut for deleting tasks (the delete key)
+- If no lists are selected (e.g. in logbook view) Shift+U and Shift+I now auto select the today list
+- Placeholder text in search box is now fainter
+- '1 day left' -> 'due tomorrow' and '1 day overdue' -> 'due yesterday'
+- Removed 'dayLeft' and 'dayOverdue' from translation
+- If there are no search results, "No Search Results" will be displayed
+- Add padding to the bottom of the tasks so that you can scroll past the last task
+- Set a max height for the notes editor
+- Deleting a list will no longer display the old tasks
+- Centered warning dialog in Wunderlist theme (again)
+
 ### 1.2.4 (2012-04-01)
 - Fixes Languages on Linux
 - Fixes localhost error on chrome
