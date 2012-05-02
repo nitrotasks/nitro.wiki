@@ -1,6 +1,6 @@
 For features that are coming, see the [roadmap](https://github.com/stayradiated/Nitro/wiki/Roadmap).
 
-### 1.2.5 (2012-04-02)
+### 1.2.5 (2012-04-03)
 - Added 'All Tasks' list
 - Search now only searches the current list (use the All Tasks list to search all tasks)
 - Fixes dropdown menu position in Wunderlist theme
@@ -14,6 +14,8 @@ For features that are coming, see the [roadmap](https://github.com/stayradiated/
 - Set a max height for the notes editor
 - Deleting a list will no longer display the old tasks
 - Centered warning dialog in Wunderlist theme (again)
+- Updated German
+- Fixes Low Graphics Label in settings
 
 ### 1.2.4 (2012-04-01)
 - Fixes Languages on Linux
