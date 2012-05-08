@@ -1,9 +1,7 @@
 This is what is planned for Nitro in the future. Check out the [changelog](https://github.com/stayradiated/Nitro/wiki/Changelog) for previous updates.
 
 ### Nitro 1.3 (Hopefully a release before May 21 (looks very likely =) ))
-- Context search
 - Nitro Sync (probably Dropbox, Ubuntu One, Google Drive)
-- All Tasks
 - Schedule Tasks
 - Recurring Tasks
 - Removal of Someday
