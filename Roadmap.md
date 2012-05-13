@@ -7,8 +7,6 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Removal of Someday
 - New Icon & Branding
 - Firefox Version
-- Windows Version
-- Mac Version
 - Online Version
 
 ### Nitro 1.4
@@ -21,6 +19,8 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Font Size Adjustment
 - Right to left UI (Arabic etc)
 - Calendar starting on Monday
+- Windows Version
+- Mac Version
 
 ### Nitro 2.0
 - Android App
