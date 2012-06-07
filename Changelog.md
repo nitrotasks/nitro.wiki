@@ -1,5 +1,30 @@
 For features that are coming, see the [roadmap](https://github.com/stayradiated/Nitro/wiki/Roadmap).
 
+### 1.4 (Not yet released)
+- Major rewrite using AgilityMVC
+- Sidebar is now resizable
+- Added #hashtags to tasks
+- Default theme is more "metro" - a lot less gradients and shadows
+- Made themes easier to create, edit and maintain
+- Multiple tasks can now be selected and deleted
+- Moved logbook to the sidebar
+- Changed the way tasks are sent to the logbook
+- Tasks in logbook are sorted by the date they were completed
+- Focus List section can now be hidden
+- Removed Edit button from panel (We are probably going to bring at back)
+- Removed "Show in Today" button
+
+---
+
+### 1.3.1 (Day after we released 1.3)
+- Fixed a major bug in Ubuntu
+
+### 1.3 (unknown)
+- Released Nitro Sync Beta
+- Bunch of other stuff I can't remember
+
+---
+
 ### 1.2.5 (2012-04-03)
 - Added 'All Tasks' list
 - Search now only searches the current list (use the All Tasks list to search all tasks)
