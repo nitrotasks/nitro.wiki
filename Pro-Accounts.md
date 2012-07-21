@@ -13,4 +13,4 @@ We'll also introduce Pro Accounts which have some extra features.
 - Email Tasks to Nitro
 - Easily restore revisions
 
-Pro Accounts will be fairly cheap. Probably **a one off fee of $10**.
+Pro Accounts will be fairly cheap. Probably **a one off fee of $3**.
