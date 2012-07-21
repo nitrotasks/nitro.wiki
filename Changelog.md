@@ -3,17 +3,17 @@ For features that are coming, see the [roadmap](https://github.com/stayradiated/
 Changelog
 =========
 
-### 1.4.7
+### 1.4.7 (Not released)
 - Translation fixes
 - Design fixes
 - Sync Fixes
 
-### 1.4.6
+### 1.4.6 (2012-07-09)
 - Added check for sync url and service
 - Added 'Metro' theme by mlms13
 - Linux version now uses AJAX to sync
 
-### 1.4.5
+### 1.4.5 (2012-06-28)
 - Added CleanDB. This cleans the local database for any errors and attempts to fix them.
 - Switched to using random IDs for tasks and lists to prevent sync errors
 - List counts now ignore completed tasks
@@ -27,13 +27,13 @@ Changelog
 - You can now move tasks in the All Tasks list
 - Moving tasks is more stable
 
-### 1.4.2
+### 1.4.2 (2012-07-22)
 - List order timestamps
 
-### 1.4.1
+### 1.4.1 (2012-07-22)
 - Bugfix for Upgrade (jstorage/jStorage)
 
-### 1.4
+### 1.4 (2012-06-22)
 - Major rewrite
 - Speed improvements
 - Stability improvements
