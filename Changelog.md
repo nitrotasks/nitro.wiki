@@ -1,24 +1,58 @@
 For features that are coming, see the [roadmap](https://github.com/stayradiated/Nitro/wiki/Roadmap).
 
-### 1.4 (Not Released)
-- Major rewrite using AgilityMVC
+Changelog
+=========
+
+### 1.4.7
+- Translation fixes
+- Design fixes
+- Sync Fixes
+
+### 1.4.6
+- Added check for sync url and service
+- Added 'Metro' theme by mlms13
+- Linux version now uses AJAX to sync
+
+### 1.4.5
+- Added CleanDB. This cleans the local database for any errors and attempts to fix them.
+- Switched to using random IDs for tasks and lists to prevent sync errors
+- List counts now ignore completed tasks
+
+### 1.4.4
+- Duplicate of 1.4.3 for Linux
+
+### 1.4.3
+- Brought back expanding notes area
+- Brought back auto linking of URLs
+- You can now move tasks in the All Tasks list
+- Moving tasks is more stable
+
+### 1.4.2
+- List order timestamps
+
+### 1.4.1
+- Bugfix for Upgrade (jstorage/jStorage)
+
+### 1.4
+- Major rewrite
 - Speed improvements
-- Stability Improvements
+- Stability improvements
+- Now using Mustache to render tasks
+- Polystorage
 - Sidebar is now resizable
-- Added #hashtags to tasks
+- Lists can now be sorted
+- Tags can now be given tags
+- Multiple tasks can now be selected, deleted and expanded (Cmd/Ctrl + Click)
 - Default theme is more "metro" - a lot less gradients and shadows
 - Made themes easier to create, edit and maintain
-- Multiple tasks can now be selected and deleted (Ctrl + Click)
 - Fixed Checkboxes in Firefox
 - Moved logbook to the sidebar
 - Changed the way tasks are sent to the logbook
 - Tasks in logbook are sorted by the date they were completed
 - Focus List section can now be hidden
 - Removed Edit button from panel 
-- Removal of Smart Lists
+- Removed Scheduled list (Too buggy, and didn't work with Sync)
 - Removed "Show in Today" button
-
----
 
 ### 1.3.1 (2012-05-24)
 - Updated Finnish
@@ -37,15 +71,13 @@ For features that are coming, see the [roadmap](https://github.com/stayradiated/
 - List of Donors
 - New Icon
 
----
-
-### 1.2.5 (2012-04-03)
+### 1.2.5 (2012-05-03)
 - Added 'All Tasks' list
 - Search now only searches the current list (use the All Tasks list to search all tasks)
 - Fixes dropdown menu position in Wunderlist theme
 - Added a keyboard shortcut for deleting tasks (the delete key)
 - If no lists are selected (e.g. in logbook view) Shift+U and Shift+I now auto select the today list
-- Placeholder text in search box is now fainter
+- Placeholder text in search beox is now fainter
 - '1 day left' -> 'due tomorrow' and '1 day overdue' -> 'due yesterday'
 - Removed 'dayLeft' and 'dayOverdue' from translation
 - If there are no search results, "No Search Results" will be displayed
@@ -56,9 +88,6 @@ For features that are coming, see the [roadmap](https://github.com/stayradiated/
 - Updated German
 - Fixes Low Graphics Label in settings
 
-### 1.2.4 (2012-04-01)
-- Fixes Languages on Linux
-- Fixes localhost error on chrome
 
 ### 1.2.3 (2012-04-30)
 - Added Hungarian
@@ -84,7 +113,6 @@ For features that are coming, see the [roadmap](https://github.com/stayradiated/
 - Adds Basque Translation
 - Adds Finnish Translation
 - Adds Polish Translation
-- Mega Refactor
 
 ---
 
