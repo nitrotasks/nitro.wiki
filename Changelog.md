@@ -3,7 +3,7 @@ For features that are coming, see the [roadmap](https://github.com/stayradiated/
 Changelog
 =========
 
-### 1.4.7 (Not released)
+### 1.4.7 (2012-07-22)
 - Translation fixes
 - Design fixes
 - Sync Fixes
