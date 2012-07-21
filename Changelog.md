@@ -7,6 +7,7 @@ Changelog
 - Translation fixes
 - Design fixes
 - Sync Fixes
+- Add Delete Everything Button
 
 ### 1.4.6 (2012-07-09)
 - Added check for sync url and service
