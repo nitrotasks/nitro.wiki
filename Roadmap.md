@@ -8,6 +8,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Mac App Store
 - Ubuntu Software Center
 - Mobile Announcement
+- Windows Skydrive
 - Font Size Adjustment
 - Right to left UI (Arabic etc)
 - Calendar starting on Monday
