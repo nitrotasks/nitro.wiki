@@ -3,8 +3,8 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 ### Nitro 1.5
 - Stable. Rock solid.
 - Print Tasks/Export
-- Windows App?
-- Pokki
+- Moar Animations
+- Pokki App
 - Mac App Store
 - Ubuntu Software Center
 - Mobile Announcement
