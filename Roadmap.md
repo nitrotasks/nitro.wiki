@@ -3,8 +3,11 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 ### Nitro 1.5
 - Stable. Rock solid.
 - Print Tasks/Export
-- Use XDG-Basedir spec
+- Windows App?
+- Pokki
+- Mac App Store
 - Ubuntu Software Center
+- Mobile Announcement
 - Font Size Adjustment
 - Right to left UI (Arabic etc)
 - Calendar starting on Monday
