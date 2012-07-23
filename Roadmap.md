@@ -12,12 +12,12 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Ubuntu Software Center
 - Mobile Announcement
 - [Windows Live Skydrive](https://skydrive.live.com/)
-- Font Size Adjustment
 - Updated Translations
 
 **Completed**
 - Right to left UI (Arabic etc)
 - Calendar starting on Monday
+- (Zooming)[http://webkitgtk.org/reference/webkitgtk/unstable/webkitgtk-webkitwebview.html#webkit-web-view-zoom-in]
 
 ### Nitro 2.0
 - Import from Things/Google Tasks/Astrid/Wunderlist etc
