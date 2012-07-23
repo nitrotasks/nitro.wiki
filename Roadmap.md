@@ -12,11 +12,11 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Mobile Announcement
 - [Windows Live Skydrive](https://skydrive.live.com/)
 - Font Size Adjustment
-- Calendar starting on Monday
 - Updated Translations
 
 **Completed**
 - Right to left UI (Arabic etc)
+- Calendar starting on Monday
 
 ### Nitro 2.0
 - Import from Things/Google Tasks/Astrid/Wunderlist etc
