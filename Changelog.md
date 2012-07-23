@@ -3,6 +3,10 @@ For features that are coming, see the [roadmap](https://github.com/stayradiated/
 Changelog
 =========
 
+### 1.5 (indev)
+- More Animations
+- Right to Left UI
+
 ### 1.4.7 (2012-07-22)
 - Translation fixes
 - Design fixes
