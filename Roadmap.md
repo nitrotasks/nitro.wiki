@@ -6,6 +6,7 @@ Strike
 - Stable. Rock solid.
 - Print Tasks/Export
 - Moar Animations
+- Skeuomorphic theme
 - [Pokki](https://www.pokki.com)
 - Mac App Store?
 - Ubuntu Software Center
