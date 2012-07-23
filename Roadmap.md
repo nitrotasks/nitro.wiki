@@ -1,12 +1,11 @@
 This is what is planned for Nitro in the future. Check out the [changelog](https://github.com/stayradiated/Nitro/wiki/Changelog) for previous updates.
 
-Strike
-
-### Nitro 1.5
+### Nitro 1.5 (eta mid august)
 - Stable. Rock solid.
 - Print Tasks/Export
 - Moar Animations
 - Skeuomorphic theme
+- Todo.txt file created on Sync
 - [Pokki](https://www.pokki.com)
 - Mac App Store?
 - Ubuntu Software Center
