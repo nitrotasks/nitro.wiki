@@ -1,17 +1,22 @@
 This is what is planned for Nitro in the future. Check out the [changelog](https://github.com/stayradiated/Nitro/wiki/Changelog) for previous updates.
 
+Strike
+
 ### Nitro 1.5
 - Stable. Rock solid.
 - Print Tasks/Export
 - Moar Animations
-- Pokki App
-- Mac App Store
+- [Pokki](https://www.pokki.com)
+- Mac App Store?
 - Ubuntu Software Center
 - Mobile Announcement
-- Windows Skydrive
+- [Windows Live Skydrive](https://skydrive.live.com/)
 - Font Size Adjustment
-- Right to left UI (Arabic etc)
 - Calendar starting on Monday
+- Updated Translations
+
+**Completed**
+- Right to left UI (Arabic etc)
 
 ### Nitro 2.0
 - Import from Things/Google Tasks/Astrid/Wunderlist etc
