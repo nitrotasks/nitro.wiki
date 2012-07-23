@@ -2,6 +2,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 
 ### Nitro 1.5 (eta mid august)
 - Stable. Rock solid.
+- Retina Display
 - Print Tasks/Export
 - Moar Animations
 - Skeuomorphic theme
