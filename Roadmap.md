@@ -6,7 +6,6 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Print Tasks/Export
 - Moar Animations
 - Skeuomorphic theme
-- Todo.txt file created on Sync
 - [Pokki](https://www.pokki.com)
 - Mac App Store?
 - Ubuntu Software Center
@@ -15,6 +14,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Updated Translations
 
 **Completed**
+- Todo.txt file created on Sync
 - Right to left UI (Arabic etc)
 - Calendar starting on Monday
 - [Zooming](http://webkitgtk.org/reference/webkitgtk/unstable/webkitgtk-webkitwebview.html#webkit-web-view-zoom-in)
