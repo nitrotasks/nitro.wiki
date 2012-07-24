@@ -4,6 +4,9 @@ Changelog
 =========
 
 ### 1.5 (indev)
+- Todo.txt file created on Sync
+- Calendar starting on Monday
+- Zooming
 - More Animations
 - Right to Left UI
 
