@@ -3,8 +3,6 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 ### Nitro 1.5 (eta mid august)
 - Stable. Rock solid.
 - Retina Display
-- Print Tasks/Export
-- Moar Animations
 - Skeuomorphic theme
 - [Pokki](https://www.pokki.com)
 - Mac App Store?
@@ -17,6 +15,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Todo.txt file created on Sync
 - Right to left UI (Arabic etc)
 - Calendar starting on Monday
+- Moar Animations
 - [Zooming](http://webkitgtk.org/reference/webkitgtk/unstable/webkitgtk-webkitwebview.html#webkit-web-view-zoom-in)
 - Restores last used list
 
@@ -27,3 +26,4 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - iOS App
 - Windows Phone App (If Microsoft gives us an incentive)
 - Windows 8 App
+- Print Tasks/Export
