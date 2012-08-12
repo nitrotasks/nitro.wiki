@@ -9,6 +9,7 @@ Changelog
 - Zooming
 - More Animations
 - Right to Left UI
+- Shows last used list on startup
 
 ### 1.4.7 (2012-07-22)
 - Translation fixes
