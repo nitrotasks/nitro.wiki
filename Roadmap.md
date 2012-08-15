@@ -3,7 +3,6 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 ### Nitro 1.5 (eta mid august)
 - Stable. Rock solid.
 - Retina Display
-- Skeuomorphic theme
 - [Pokki](https://www.pokki.com)
 - Mac App Store?
 - Ubuntu Software Center
@@ -16,6 +15,7 @@ This is what is planned for Nitro in the future. Check out the [changelog](https
 - Right to left UI (Arabic etc)
 - Calendar starting on Monday
 - Moar Animations
+- HTML5 Drag and Drop
 - [Zooming](http://webkitgtk.org/reference/webkitgtk/unstable/webkitgtk-webkitwebview.html#webkit-web-view-zoom-in)
 - Restores last used list
 
