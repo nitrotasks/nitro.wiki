@@ -1,13 +1,11 @@
 This is what is planned for Nitro in the future. Check out the [changelog](https://github.com/stayradiated/Nitro/wiki/Changelog) for previous updates.
 
 ### Nitro 1.5 (eta mid august)
-- Stable. Rock solid.
 - Retina Display
 - [Pokki](https://www.pokki.com)
-- Mac App Store?
+- Mac App Store
 - Ubuntu Software Center
 - Mobile Announcement
-- [Windows Live Skydrive](https://skydrive.live.com/)
 - Updated Translations
 
 **Completed**
