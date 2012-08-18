@@ -9,6 +9,7 @@ Changelog
 - Zooming
 - More Animations
 - Right to Left UI
+- HTML5 Drag and Drop
 - Shows last used list on startup
 - Changelog
 
