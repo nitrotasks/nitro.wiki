@@ -1,23 +1,7 @@
 This is what is planned for Nitro in the future. Check out the [changelog](https://github.com/stayradiated/Nitro/wiki/Changelog) for previous updates.
 
-### Nitro 1.5 (eta mid august)
-- [Pokki](https://www.pokki.com)
-- Mac App Store
-- Ubuntu Software Center
-- Mobile Announcement
-- Updated Translations
-
-**Completed**
-- Retina Display
-- Todo.txt file created on Sync
-- Right to left UI (Arabic etc)
-- Calendar starting on Monday
-- Moar Animations
-- HTML5 Drag and Drop
-- [Zooming](http://webkitgtk.org/reference/webkitgtk/unstable/webkitgtk-webkitwebview.html#webkit-web-view-zoom-in)
-- Restores last used list
-
 ### Nitro 2.0
+- Nested Tasks
 - Import from Things/Google Tasks/Astrid/Wunderlist etc
 - [Pro Accounts](https://github.com/stayradiated/Nitro/wiki/Pro-Accounts)
 - Android App
