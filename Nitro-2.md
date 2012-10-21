@@ -7,4 +7,5 @@ Nitro 2 is going to change the experience a bit.
 * Filter Lists - Like smart folders in OS X
 * Shared Lists (Only Pro users can create these)
 * Export to HTML, PDF, Text, Markdown (Pro Feature)
+* Send Via Email (Pro Feature)
 * A more awesome, faster web version
