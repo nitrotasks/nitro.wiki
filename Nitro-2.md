@@ -10,6 +10,9 @@ Nitro 2 is going to change the experience a bit.
 * Add via Email (Pro Feature)
 * A more awesome, faster web version
 
+###Stuff that has been done
+* Tags have been moved to hashtags
+
 ###Technical Stuff
 * Switching to Angular JS
 * Redis & Node on Server (why switch?)
