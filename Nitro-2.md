@@ -1,4 +1,4 @@
-Nitro 2.0 is going to change the experience a bit.
+Nitro 2 is going to change the experience a bit.
 
 * Today & Next are being removed
 * Inbox will be the only compulsory list
