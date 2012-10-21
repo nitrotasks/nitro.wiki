@@ -9,3 +9,8 @@ Nitro 2 is going to change the experience a bit.
 * Export to HTML, PDF, Text, Markdown (Pro Feature)
 * Add via Email (Pro Feature)
 * A more awesome, faster web version
+
+###Technical Stuff
+* Switching to Angular JS
+* Redis & Node on Server (why switch?)
+* The most easy Pro Account system to circumvent in the world
