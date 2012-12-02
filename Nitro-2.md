@@ -4,7 +4,7 @@ Nitro 2 is going to change the experience a bit.
 * Inbox will be the only compulsory list
 * Folders - Like iOS (only one level of hierarchy)
 * Pro Accounts
-* Shared Lists (Only Pro users can create these)
+* Shared Lists
 * Export to HTML, PDF, Text, Markdown, Print (Pro Feature)
 * Add via Email (Pro Feature)
 * A more awesome, faster web version
