@@ -11,5 +11,6 @@ We'll also introduce Pro Accounts which have some extra features.
 - Pro Badge
 - Email Tasks to Nitro
 - Export Tasks
+- Email Reminders
 
 Pro Accounts will be fairly cheap. Probably **a one off fee of $3**. Previous donators will get a pro account for free.
