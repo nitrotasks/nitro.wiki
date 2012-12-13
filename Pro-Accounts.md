@@ -1,10 +1,4 @@
-Nitro sync will cost money to run. Nitro sync will be **free** but the web version will have ads.
-
-We'll also introduce Pro Accounts which have some extra features.
-
-**Pro Accounts will support the development of Nitro**
-
-### Pro Features
+# Pro Features
 - No Ads - We have ads? Maybe, in the web version one day?
 - Priority Support
 - A warm fuzzy feeling
@@ -12,5 +6,6 @@ We'll also introduce Pro Accounts which have some extra features.
 - Email Tasks to Nitro
 - Export Tasks
 - Email Reminders
+- Realtime Sync
 
-Pro Accounts will be fairly cheap. Probably **a one off fee of $3**. Previous donators will get a pro account for free.
+Pro Accounts will be fairly cheap. Probably **a one off fee of $5**. Previous donators will get a pro account for free.
