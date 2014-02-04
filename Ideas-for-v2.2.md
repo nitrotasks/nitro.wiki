@@ -1,6 +1,6 @@
 ### Auto Darkness
 
-**Added in v2.1 by Jono**
+**Added in v2.1 by @consindo**
 
 At night, night mode is enabled.
 In the morning, it is turned off.
