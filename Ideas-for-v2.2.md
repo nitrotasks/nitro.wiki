@@ -7,6 +7,14 @@ In the morning, it is turned off.
 
 Similar to the Tweetbot app.
 
+### Nitro Server API
+
+Write a rest api that allows people to create and edit tasks, lists etc.
+
+Could be used to make plugins.
+
+Possibly integrate with services like IFTTT.
+
 ### Network Status Icon
 
 Display an icon to show the current status of the network connection.
