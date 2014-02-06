@@ -1,11 +1,8 @@
-### Auto Darkness
+### Copy/Cut/Paste Tasks
 
-**Added in v2.1 by @consindo**
+https://github.com/CaffeinatedCode/nitro/issues/291
 
-At night, night mode is enabled.
-In the morning, it is turned off.
-
-Similar to the Tweetbot app.
+Would need to implement some kind of clipboard system to store tasks in.
 
 ### Nitro Server API
 
@@ -28,3 +25,12 @@ Display an icon to show the current status of the network connection.
 Like we had in the old 1.x version, but less buggy.
 
 Could also include email and OS notifications.
+
+### Auto Darkness
+
+**Added in v2.1 by @consindo**
+
+At night, night mode is enabled.
+In the morning, it is turned off.
+
+Similar to the Tweetbot app.
