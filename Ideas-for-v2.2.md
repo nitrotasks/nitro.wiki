@@ -6,11 +6,13 @@ Would need to implement some kind of clipboard system to store tasks in.
 
 ### Nitro Server API
 
+This could be very useful for helping people to write plugins or syncing Nitro with other task management services.
+
 Write a rest api that allows people to create and edit tasks, lists etc.
 
-Could be used to make plugins.
-
 Possibly integrate with services like IFTTT.
+
+Or we could just document the current websocket api for people to use?
 
 ### Network Status Icon
 
