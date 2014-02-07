@@ -36,6 +36,12 @@ We do not want to host files on the server.
 
 So, probably use the Dropbox api to upload files and link to them from there.
 
+This would require the user to connect their Nitro account to their Dropbox account.
+
+### Connect Dropbox/Ubuntu 1/Google Drive
+
+This would allow people to keep a backup of their data on another cloud service.
+
 ### Auto Darkness
 
 **Added in v2.1 by @consindo**
