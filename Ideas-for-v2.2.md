@@ -42,6 +42,8 @@ This would require the user to connect their Nitro account to their Dropbox acco
 
 This would allow people to keep a backup of their data on another cloud service.
 
+Would use OAuth for authentication.
+
 ### Auto Darkness
 
 **Added in v2.1 by @consindo**
