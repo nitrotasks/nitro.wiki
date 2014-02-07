@@ -28,6 +28,14 @@ Like we had in the old 1.x version, but less buggy.
 
 Could also include email and OS notifications.
 
+### Attach files to tasks
+
+https://github.com/CaffeinatedCode/nitro/issues/221
+
+We don't want to host peoples files.
+
+Probably use the Dropbox api to upload files and link to them from there.
+
 ### Auto Darkness
 
 **Added in v2.1 by @consindo**
