@@ -32,9 +32,9 @@ Could also include email and OS notifications.
 
 https://github.com/CaffeinatedCode/nitro/issues/221
 
-We don't want to host peoples files.
+We do not want to host files on the server.
 
-Probably use the Dropbox api to upload files and link to them from there.
+So, probably use the Dropbox api to upload files and link to them from there.
 
 ### Auto Darkness
 
