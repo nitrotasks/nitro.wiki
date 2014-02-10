@@ -22,6 +22,12 @@ Display an icon to show the current status of the network connection.
 - Online
 - Syncing
 
+### Mark Tasks Which Have Not Been Synced
+
+Useful for when you are in offline mode, and want to know which changes haven't been sent to the server.
+
+Could be marked by a small icon to the left of where the date would be.
+
 ### Recurring and Scheduled Tasks
 
 Like we had in the old 1.x version, but less buggy.
