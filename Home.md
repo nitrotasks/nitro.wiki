@@ -2,11 +2,11 @@
 
 ## Pages
 
-### Ideas for v2.2.
+### Nitro 3.0
 
-https://github.com/CaffeinatedCode/nitro/wiki/Ideas-for-v2.2
+https://github.com/nitrotasks/nitro/wiki/Nitro-3.0
 
-> Ideas for version 2.2
+> What's coming in the next version of Nitro
 
 ### Roadmap
 
@@ -18,4 +18,4 @@ https://github.com/stayradiated/Nitro/wiki/Roadmap
 
 https://github.com/stayradiated/Nitro/wiki/Changelog
 
-> Lists everything that has been implemented.
+> Everything that has been implemented in Stable Releases
