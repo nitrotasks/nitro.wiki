@@ -3,7 +3,7 @@ For features that are coming, see the [roadmap](https://github.com/stayradiated/
 Changelog
 =========
 
-### 1.5 (indev)
+### 1.5
 - Todo.txt file created on Sync
 - Calendar starting on Monday
 - Zooming
