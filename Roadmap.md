@@ -1,10 +1,7 @@
 This is what is planned for Nitro in the future. Check out the [changelog](https://github.com/stayradiated/Nitro/wiki/Changelog) for previous updates.
 
-# 3.0
-See https://github.com/nitrotasks/nitro/wiki/Nitro-3.0
+# Releases
+https://github.com/nitrotasks/nitro/releases
 
-# 3.1
-- Night Mode / Themes
-- Shared Lists
-- Desktop App
-- RTL Language Support
+# Plans
+Nothing planned yet. We'll wait to see what feedback we get from the beta.
